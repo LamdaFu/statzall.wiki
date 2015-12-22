@@ -1,3 +1,5 @@
+Set of data science primitives, with associated properties. Quantiles will have suffixes depending on the precision of the quantile, with min and max precision being the bounds. For example, percentiles will have suffixes q000-q099.
+
 |    NAME_CAPS             |    Name                 |    Cumulative    |    Quantile    | Description                                                                                  |
 |--------------------------|-------------------------|------------------|----------------|----------------------------------------------------------------------------------------------|
 |    COUNT                 |    count                |    true          |    false       | Count of all instances, null or not                                                          |
