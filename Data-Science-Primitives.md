@@ -21,4 +21,4 @@ The Data Science Primitives with associated properties are listed below. Quantil
 |    MEAN_ABS_DEVIATION    |    meanAbsDeviation     |    false         |    false       |                                                                                              |
 |    SKEWNESS              |    skewness             |    false         |    false       |                                                                                              |
 |    KURTOSIS              |    kurtosis             |    false         |    false       |                                                                                              |
-|    QUANTILE              |    q                    |    false         |    true        |                                                                                              |
+|    QUANTILE              |    q0*                    |    false         |    true        |                                                                                              |
