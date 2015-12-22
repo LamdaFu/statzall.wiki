@@ -1,6 +1,6 @@
 Statzall streams data science primitive calculations very efficiently without having to sort data.  i.e. quantiles and median normally require sorting of all data items to calculate.  Statzall utilizes advanced [Colt](https://dst.lbl.gov/ACSSoftware/colt/api/hep/aida/bin/QuantileBin1D.html) libraries developed at CERN in the late 90s to accomplish this.  Typical performance on a single core is 8 mm data items per second in under 100 MiB of RAM.  Please feel free to run the unit tests to verify this for your hardware.
 
-Set of data science primitives, with associated properties. Quantiles will have suffixes depending on the precision of the quantile, with min and max precision being the bounds. For example, percentiles will have suffixes q000-q099.
+The Data Science Primitives with associated properties are listed below. Quantiles will have suffixes depending on the precision of the quantile, with min and max precision being the bounds. For example, percentiles will have suffixes q000-q099.  There is no design time limit on the number of quantiles supported.
 
 |    NAME_CAPS             |    Name                 |    Cumulative    |    Quantile    | Description                                                                                  |
 |--------------------------|-------------------------|------------------|----------------|----------------------------------------------------------------------------------------------|
