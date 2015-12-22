@@ -7,7 +7,7 @@ The Data Science Primitives with associated properties are listed below. Quantil
 |    COUNT                 |    count                |    true          |    false       | Count of all instances, null or not                                                          |
 |    COUNT_NULL            |    countNull            |    true          |    false       | Count of null instances                                                                      |
 |    COUNT_NaN             |    countNaN             |    true          |    false       | Count of instances not a number                                                              |
-|    COUNT_USABLE          |    countUsable          |    true          |    false       | Count of instances used for cumulative and quantile metrics                                  |
+|    COUNT_USABLE          |    countUsable          |    true          |    false       | Count of instances useable for calculations                                  |
 |    COUNT_DISTINCT        |    countDistinct        |    false         |    false       | Count of distinct usable instances                                                           |
 |    MIN                   |    min                  |    true          |    true        | Minimum value.  For unions the character data will come first in order, followed by numerics |
 |    MAX                   |    max                  |    true          |    true        | Minimum value.  See min description for note about unions                                    |
