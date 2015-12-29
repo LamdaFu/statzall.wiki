@@ -1,1 +1,1 @@
-Welcome to the statzall wiki!
+statzall provides scale-free automated feature extraction for union data types.  Measure fields can contain any type of text or numeric data or a combination of both via λ夫 Unibit encoding (open source).  Utilizes the Colt streaming statistics library developed at CERN in the late 90s.
